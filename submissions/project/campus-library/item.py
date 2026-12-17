@@ -19,7 +19,6 @@ class Item(ABC):
     def __eq__(self, other):
         if not isinstance(other, Item):
             return NotImplemented
-
         return (
             type(self) == type(other)
             and self.title == other.title
